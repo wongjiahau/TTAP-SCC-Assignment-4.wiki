@@ -1,9 +1,9 @@
 ## Content
-1. [Login](https://github.com/wongjiahau/TTAP-SCC-Assignment-4/wiki/How-To-Use/_edit#step-1-login)
-2. [Select Subjects](https://github.com/wongjiahau/TTAP-SCC-Assignment-4/wiki/How-To-Use/_edit#step-2-select-subjects)
-3. [Set Time Constraint](https://github.com/wongjiahau/TTAP-SCC-Assignment-4/wiki/How-To-Use/_edit#step-3-set-time-constraint)
-4. [Save The Timetable](https://github.com/wongjiahau/TTAP-SCC-Assignment-4/wiki/How-To-Use/_edit#step-4-save-the-timetable)
-5. [Extra Tips](https://github.com/wongjiahau/TTAP-SCC-Assignment-4/wiki/How-To-Use/_edit#extra-tips)
+1. [Login](https://github.com/wongjiahau/TTAP-SCC-Assignment-4/wiki/How-To-Use#step-1-login)
+2. [Select Subjects](https://github.com/wongjiahau/TTAP-SCC-Assignment-4/wiki/How-To-Use#step-2-select-subjects)
+3. [Set Time Constraint](https://github.com/wongjiahau/TTAP-SCC-Assignment-4/wiki/How-To-Use#step-3-set-time-constraint)
+4. [Save The Timetable](https://github.com/wongjiahau/TTAP-SCC-Assignment-4/wiki/How-To-Use#step-4-save-the-timetable)
+5. [Extra Tips](https://github.com/wongjiahau/TTAP-SCC-Assignment-4/wiki/How-To-Use#extra-tips)
 
 -------------------------------------------------------------------------------
 
