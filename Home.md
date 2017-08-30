@@ -1,4 +1,4 @@
-Welcome to the TTAP-SCC-Assignment-4 wiki!
+# Welcome to the TTAP-SCC-Assignment-4 wiki
 
 ## What is TTAP?
 TTAP is a hobby project initiated by Jia Hau. The purpose of this software is to solve a problem that most UTAR student face in every end of a semester in UTAR which is **arranging and bidding the timetable**.
