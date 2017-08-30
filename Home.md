@@ -24,3 +24,5 @@ Actually there are no problem for step 1, 2 and 4, the only problem is step 3.
 
 However, the course time for some subject has been modified few hours before the registration start and Ali only realized when he start to bid for the timetable. At the end, he couldn’t get the desire timetable. 
 
+## Download
+Windows 7, 8, 10  > https://goo.gl/5XBxHV
