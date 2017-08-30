@@ -15,7 +15,7 @@ Why TTAP was introduced? Let see what happen to a student called "Ali" when he a
 **Troublesome uh huh?**
 
 Actually there are no problem for step 1, 2 and 4, the only problem is step 3. 
-### Problem Faced By Ali in step 3
+### Problem Faced By Student in step 3
 * Ali do not know how to start to arrange the program 
 * Ali want to minimize the gap between classes but couldn’t find a solution.
 * Ali like to has no class on Monday but he cannot arrange a possible timetable for his desire.
